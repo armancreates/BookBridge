@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Edit Book - BookBridge</title>
+    <link rel="stylesheet"
+          href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+
+    <section id="sell">
+        <h2>Edit Book Details</h2>
+
+        <form method="POST">
+            <input type="text"
+                   name="bookName"
+                   value="{{ book[1] }}"
+                   placeholder="Enter book name"
+                   required>
+
+            <input type="number"
+                   name="bookPrice"
+                   value="{{ book[2] }}"
+                   min="1"
+                   step="0.01"
+                   placeholder="Enter price"
+                   required>
+
+            <select name="bookCondition" required>
+                <option value="Good"
+                    {% if book[3] == "Good" %}selected{% endif %}>
+                    Good
+                </option>
+
+                <option value="Very Good"
+                    {% if book[3] == "Very Good" %}selected{% endif %}>
+                    Very Good
+                </option>
+
+                <option value="Like New"
+                    {% if book[3] == "Like New" %}selected{% endif %}>
+                    Like New
+                </option>
+            </select>
+
+            <button type="submit">Save Changes</button>
+        </form>
+
+        <p><a href="/">Cancel and Go Back</a></p>
+    </section>
+
+</body>
+</html>
