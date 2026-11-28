@@ -8,7 +8,7 @@ The project is built using Python and Flask for the backend, SQLite for storing 
 
 ## Features
 
-- Add Books: Add a book with its name, price, condition, and seller name.
+- Add Books: Add a book with its name, price, condition, seller name and seller's contact number.
 - Search Books: Search for books by title.
 - View Book Details: View information about a book using a popup.
 - Edit Listings: Update existing book information.
@@ -81,7 +81,6 @@ The objective of BookBridge is to provide a simple platform for managing second-
 ## Future Improvements
 
 - User registration and login
-- Seller contact information
 - Book categories and filters
 - Book cover images
 - A book exchange request system
